@@ -1,5 +1,8 @@
 # Video Deep Reader 2.0.5
 
+> 没时间看长视频？video-digest（视频深读）把 YouTube 视频提炼成中文结构化笔记——按主题成文、区分事实与观点、附原链接与时间戳可跳回（v2.0.5）。用法：丢一个 YouTube 链接给它，说「深读这个视频」。
+
+
 Turn a YouTube link, video ID, or supplied transcript into timestamped notes that help you decide, understand, or verify.
 
 ## Output modes
@@ -78,3 +81,7 @@ Notes follow the language of the current request. The single helper emits JSON, 
 ## License
 
 [MIT](LICENSE)
+
+---
+
+巴扎嘿（AI 实操分享）· 博客：bonnieai.me · 更多 skill：ClawHub @bonniegeng-max
